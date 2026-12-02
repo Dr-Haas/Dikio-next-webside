@@ -56,7 +56,7 @@ const Cell = ({ value }: { value: string | boolean }) => {
       </td>
     );
   return (
-    <td className="px-4 py-3 text-white/90 text-sm md:text-base text-center">
+    <td className="px-4 py-3 text-dikio-paragraph text-sm md:text-base text-center">
       {value}
     </td>
   );
@@ -64,33 +64,33 @@ const Cell = ({ value }: { value: string | boolean }) => {
 
 const ConsultantComparisonSection = () => {
   return (
-    <section className="py-20 md:py-28 px-4 bg-dikio-blue">
+    <section className="py-20 md:py-28 px-4 bg-dikio-background">
       <div className="max-w-5xl mx-auto">
         <h2
           data-gsap="text-reveal"
-          className="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center mb-12 md:mb-16"
+          className="text-2xl sm:text-3xl md:text-4xl font-bold text-dikio-paragraph text-center mb-12 md:mb-16"
           style={{ fontFamily: "'Playfair Display', serif" }}
         >
           Pourquoi pas un consultant classique ?
         </h2>
         <div
           data-gsap="fade-up"
-          className="rounded-xl border border-white/10 bg-white/5 overflow-hidden"
+          className="rounded-xl border border-dikio-title/15 bg-white/60 overflow-hidden"
         >
           <div className="overflow-x-auto">
             <table className="w-full min-w-[600px] border-collapse">
               <thead>
-                <tr className="border-b border-white/10">
-                  <th className="px-4 py-4 text-left text-white/70 font-medium text-sm uppercase tracking-wide">
+                <tr className="border-b border-dikio-title/15">
+                  <th className="px-4 py-4 text-left text-dikio-paragraph/70 font-medium text-sm uppercase tracking-wide">
                     Critère
                   </th>
                   <th className="px-4 py-4 text-center text-dikio-subtitle font-semibold">
                     Dikio
                   </th>
-                  <th className="px-4 py-4 text-center text-white/80 font-semibold">
+                  <th className="px-4 py-4 text-center text-dikio-paragraph font-semibold">
                     Consultant freelance généraliste
                   </th>
-                  <th className="px-4 py-4 text-center text-white/80 font-semibold">
+                  <th className="px-4 py-4 text-center text-dikio-paragraph font-semibold">
                     Grand cabinet de conseil
                   </th>
                 </tr>
@@ -99,9 +99,9 @@ const ConsultantComparisonSection = () => {
                 {rows.map((row, index) => (
                   <tr
                     key={index}
-                    className="border-b border-white/5 last:border-0"
+                    className="border-b border-dikio-title/10 last:border-0"
                   >
-                    <td className="px-4 py-3 text-white/90 text-sm md:text-base">
+                    <td className="px-4 py-3 text-dikio-paragraph text-sm md:text-base">
                       {row.criterion}
                     </td>
                     <Cell value={row.dikio} />

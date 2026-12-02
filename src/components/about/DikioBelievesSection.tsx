@@ -31,11 +31,11 @@ const beliefs = [
 
 const DikioBelievesSection = () => {
   return (
-    <section className="py-20 md:py-28 px-4 bg-dikio-blue">
+    <section className="py-20 md:py-28 px-4 bg-dikio-background">
       <div className="max-w-5xl mx-auto">
         <h2
           data-gsap="text-reveal"
-          className="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center mb-12 md:mb-16"
+          className="text-2xl sm:text-3xl md:text-4xl font-bold text-dikio-paragraph text-center mb-12 md:mb-16"
           style={{ fontFamily: "'Playfair Display', serif" }}
         >
           Ce en quoi Dikio croit
@@ -45,12 +45,12 @@ const DikioBelievesSection = () => {
             <div
               key={index}
               data-gsap="fade-up"
-              className="rounded-xl border border-white/10 bg-white/5 p-5 md:p-6"
+              className="rounded-xl border border-dikio-title/15 bg-white/60 p-5 md:p-6"
             >
-              <span className="inline-block w-10 h-10 rounded-lg bg-white/10 text-white font-bold text-sm flex items-center justify-center mb-4">
+              <span className="inline-block w-10 h-10 rounded-lg bg-dikio-title/10 text-dikio-paragraph font-bold text-sm flex items-center justify-center mb-4">
                 {item.number}
               </span>
-              <p className="text-white/90 text-sm md:text-base leading-relaxed">
+              <p className="text-dikio-paragraph/90 text-sm md:text-base leading-relaxed">
                 {item.text}
               </p>
             </div>

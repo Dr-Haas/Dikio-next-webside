@@ -6,19 +6,17 @@ import WhyDikioExistsSection from '@/components/about/WhyDikioExistsSection';
 import DikioBelievesSection from '@/components/about/DikioBelievesSection';
 import EtymologySection from '@/components/about/EtymologySection';
 import AboutFounderBlock from '@/components/about/AboutFounderBlock';
-import ConsultantComparisonSection from '@/components/about/ConsultantComparisonSection';
 import AboutMethodCTA from '@/components/about/AboutMethodCTA';
 
 const About = () => {
   return (
-    <div className="min-h-screen bg-dikio-blue">
+    <div className="min-h-screen bg-dikio-background">
       <main>
         <AboutAuditHero />
         <WhyDikioExistsSection />
         <DikioBelievesSection />
-        <EtymologySection variant="dark" />
+        <EtymologySection variant="light" />
         <AboutFounderBlock />
-        <ConsultantComparisonSection />
         <AboutMethodCTA />
       </main>
     </div>

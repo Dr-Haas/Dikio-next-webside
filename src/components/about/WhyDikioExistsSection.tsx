@@ -22,22 +22,22 @@ const blocks = [
 
 const WhyDikioExistsSection = () => {
   return (
-    <section className="py-20 md:py-28 px-4 bg-dikio-blue">
+    <section className="py-20 md:py-28 px-4 bg-dikio-background">
       <div className="max-w-4xl mx-auto">
         <h2
           data-gsap="text-reveal"
-          className="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center mb-12 md:mb-16"
+          className="text-2xl sm:text-3xl md:text-4xl font-bold text-dikio-paragraph text-center mb-12 md:mb-16"
           style={{ fontFamily: "'Playfair Display', serif" }}
         >
           Pourquoi Dikio existe
         </h2>
-        <div className="rounded-xl border border-white/10 bg-white/5 p-6 md:p-8 space-y-8 md:space-y-10">
+        <div className="rounded-xl border border-dikio-title/15 bg-white/60 p-6 md:p-8 space-y-8 md:space-y-10">
           {blocks.map((block, index) => (
             <div key={index} data-gsap="fade-up">
               <h3 className="text-dikio-subtitle font-semibold text-lg mb-3">
                 {block.title}
               </h3>
-              <p className="text-white/90 leading-relaxed">{block.content}</p>
+              <p className="text-dikio-paragraph/90 leading-relaxed">{block.content}</p>
             </div>
           ))}
         </div>

@@ -5,11 +5,11 @@ import Link from 'next/link';
 
 const AboutFounderBlock = () => {
   return (
-    <section className="py-20 md:py-28 px-4 bg-dikio-blue">
+    <section className="py-20 md:py-28 px-4 bg-dikio-background">
       <div className="max-w-4xl mx-auto">
         <h2
           data-gsap="text-reveal"
-          className="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center mb-12"
+          className="text-2xl sm:text-3xl md:text-4xl font-bold text-dikio-paragraph text-center mb-12"
           style={{ fontFamily: "'Playfair Display', serif" }}
         >
           Gary Haas — Fondateur
@@ -25,7 +25,7 @@ const AboutFounderBlock = () => {
           <div className="flex-1 space-y-6">
             <p
               data-gsap="fade-up"
-              className="text-white/90 leading-relaxed text-lg"
+              className="text-dikio-paragraph/90 leading-relaxed text-lg"
             >
               Gary n&apos;a pas commencé par l&apos;IA. Il a commencé par la
               musique, le design, la stratégie digitale. Vingt-cinq ans à
@@ -36,7 +36,7 @@ const AboutFounderBlock = () => {
             </p>
             <p
               data-gsap="fade-up"
-              className="text-white/90 leading-relaxed text-lg"
+              className="text-dikio-paragraph/90 leading-relaxed text-lg"
             >
               Pendant neuf ans, il a travaillé à l&apos;intersection du Legal, de
               la Tech et de la MedTech. Il est l&apos;architecte de{' '}
@@ -49,7 +49,7 @@ const AboutFounderBlock = () => {
             </p>
             <p
               data-gsap="fade-up"
-              className="text-white/90 leading-relaxed text-lg"
+              className="text-dikio-paragraph/90 leading-relaxed text-lg"
             >
               Ce qui distingue Gary, ce n&apos;est pas la technique, c&apos;est
               le regard. Il voit les frictions que les organisations ne voient
